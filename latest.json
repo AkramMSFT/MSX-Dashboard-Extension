@@ -1,0 +1,33 @@
+{
+    "version":  "2.3",
+    "files":  [
+                  {
+                      "path":  "Update.ps1",
+                      "sha256":  "0841f2bb8c49e31f6b0803e559d76f52451f9f08164bf74794ac40c53bd2666d"
+                  },
+                  {
+                      "path":  "extension/background.js",
+                      "sha256":  "fae2b659963ebc88f4f957b0b736f13e230ee312570c32f2c9c0c353e6516e88"
+                  },
+                  {
+                      "path":  "extension/icon128.png",
+                      "sha256":  "7e46f57d3179c0af776dd21843c5c08c3438132578a29c44cda0ddcde8803620"
+                  },
+                  {
+                      "path":  "extension/icon32.png",
+                      "sha256":  "b14a80eb0cfd62a97692638075905eab05a60f06941c00e2c86aaa8cd5e70624"
+                  },
+                  {
+                      "path":  "extension/manifest.json",
+                      "sha256":  "81dbd671f3d6b537894c7078ea04379d6b18d3f5810fa9408b6b7f7147baed1b"
+                  },
+                  {
+                      "path":  "extension/msx-dashboard.js",
+                      "sha256":  "788a6ad844c5fa1b0916bfeaaf375e7983f400d932e2f979e243b59b2aeded8f"
+                  },
+                  {
+                      "path":  "extension/resume.js",
+                      "sha256":  "1bc0854feafb4d78c292760120124c23c9d5c84b996cf47182ac203905e546e7"
+                  }
+              ]
+}

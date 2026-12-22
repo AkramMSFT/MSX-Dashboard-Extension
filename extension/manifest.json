@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "MSX dashboard",
+  "version": "2.3",
+  "description": "Opens the MSX opportunity dashboard over an MSX page, using your own MSX sign-in.",
+  "minimum_chrome_version": "111",
+  "action": { "default_title": "Open MSX dashboard (Alt+Shift+M)", "default_icon": { "32": "icon32.png", "128": "icon128.png" } },
+  "icons": { "32": "icon32.png", "128": "icon128.png" },
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [{ "matches": ["https://microsoftsales.crm.dynamics.com/*"], "js": ["resume.js"], "run_at": "document_start" }],
+  "permissions": ["scripting", "storage", "tabs"],
+  "host_permissions": ["https://microsoftsales.crm.dynamics.com/*"],
+  "commands": { "_execute_action": { "suggested_key": { "default": "Alt+Shift+M" } } }
+}

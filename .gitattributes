@@ -1,0 +1,7 @@
+* text=auto
+*.cmd text eol=crlf
+# Hashes in latest.json are of these exact bytes.
+extension/** -text
+Update.ps1 -text
+latest.json -text
+latest.json.sig -text
