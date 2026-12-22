@@ -1,13 +1,13 @@
 {
-    "version":  "2.3",
+    "version":  "2.4",
     "files":  [
                   {
                       "path":  "Update.ps1",
-                      "sha256":  "0841f2bb8c49e31f6b0803e559d76f52451f9f08164bf74794ac40c53bd2666d"
+                      "sha256":  "cde75f0114acfdfac5f710399ceddb0c697fd49e272de3fe3af23d3656ac7d96"
                   },
                   {
                       "path":  "extension/background.js",
-                      "sha256":  "fae2b659963ebc88f4f957b0b736f13e230ee312570c32f2c9c0c353e6516e88"
+                      "sha256":  "580bf20c5b99b5488dd451b5bca0f1376fe4e1607209c57c90f82617655f1d66"
                   },
                   {
                       "path":  "extension/icon128.png",
@@ -19,11 +19,11 @@
                   },
                   {
                       "path":  "extension/manifest.json",
-                      "sha256":  "81dbd671f3d6b537894c7078ea04379d6b18d3f5810fa9408b6b7f7147baed1b"
+                      "sha256":  "07ac34a1378e1a0dd42d88b1e927c99038b8a6cf058a03344e93d5e87f394269"
                   },
                   {
                       "path":  "extension/msx-dashboard.js",
-                      "sha256":  "788a6ad844c5fa1b0916bfeaaf375e7983f400d932e2f979e243b59b2aeded8f"
+                      "sha256":  "550eab37169ccc3c1f95492fe7f00ee4866685f2c0ccf0c9b3e5ec2afa02ea43"
                   },
                   {
                       "path":  "extension/resume.js",
@@ -33,7 +33,7 @@
     "mac":  [
                 {
                     "path":  "update-mac.sh",
-                    "sha256":  "fc305d5d696fd6eaec6975caed1d07122fa5ed72c0213c1418092a04050773e9"
+                    "sha256":  "673f2b232aa5b790376a9506c7146101427f99c42e7ea690d4ac0d6c4e2f2a50"
                 }
             ]
 }

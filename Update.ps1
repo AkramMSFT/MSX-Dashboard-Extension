@@ -1,6 +1,6 @@
 # Brings the installed MSX dashboard extension up to the published version. Runs daily from the scheduled task made by Install.ps1.
 # Nothing is changed unless the published file list carries a valid signature and every file matches its hash.
-param([string]$Source = 'https://raw.githubusercontent.com/AkramMSFT/MSX-Dashboard-Extension/main')
+param([string]$Source = 'https://raw.githubusercontent.com/AkramMSFT/MSX-GBB-Dashboard-Extension/main')
 $ErrorActionPreference = 'Stop'
 $publicKey = '<RSAKeyValue><Modulus>uedDREzquR7UM/Z6Ad8s637nEyqauVykc72FKKC0ce1BzrSV6p2d1m0d1ZytdIgfsPUX+XVI5WZHv/mU3kImjfnSfwgns4Iazw8LNdMdfYxoykSf1Ksv0a8v9g9LDiDgHdMu7TyigZ5n0fuylPe9v9t74yhv135tTZWSeIA2ygm/5YAU8VjPevyTZscr82DcDsTr5oWUnkZkRSo1T8WYbkxR2Tm11+qFRN20i0k/hQS7ZYCMoHNNRCHAIxW0hMBVmVEJwNHfJe7S4ILYURPizf9oZa2QWaI2voVWibC+YyoawI8T5nE4IEwVPNC8hdQrUYbBNPX/9oSVFawYhdp9ISHNHeqBhRX7LZQAid07Y5LVo4gonuFpb2BrEub3NHieb8Cunrd8uw4cIYmTl+E9xIgdsKCMBkxAlX5H4DtXNTfAGcIpx3ZRyuynQ/nmBbvaHgidfu1zKJM2F+C9J/z27SK+zvJvIBqUVe/bfirWKab78xZMgPYL8+cfgr5PVKal</Modulus><Exponent>AQAB</Exponent></RSAKeyValue>'
 $extension = Join-Path $PSScriptRoot 'extension'

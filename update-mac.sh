@@ -4,7 +4,7 @@
 set -euo pipefail
 export PATH=/usr/bin:/bin:/usr/sbin:/sbin LC_ALL=C
 
-SOURCE="${1:-https://raw.githubusercontent.com/AkramMSFT/MSX-Dashboard-Extension/main}"
+SOURCE="${1:-https://raw.githubusercontent.com/AkramMSFT/MSX-GBB-Dashboard-Extension/main}"
 ROOT="$(cd "$(dirname "$0")" && pwd)"
 LOG="$ROOT/update.log"
 PUBLIC_KEY='-----BEGIN PUBLIC KEY-----
