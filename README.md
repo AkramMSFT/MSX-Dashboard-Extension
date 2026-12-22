@@ -1,10 +1,10 @@
-# MSX dashboard extension
+# MSX GBB dashboard extension
 
 A browser extension for Microsoft Edge, Google Chrome and other Chromium browsers. It shows your MSX opportunities, deal teams, milestones, timeline notes and Security GBB updates in one dashboard, read live from MSX with your own sign-in.
 
 You need your own access to MSX (`microsoftsales.crm.dynamics.com`). The extension gives no access of its own and contains no accounts or customer data. This is a personal project, not an official Microsoft product.
 
-**[Download the latest version](https://github.com/AkramMSFT/MSX-Dashboard-Extension/archive/refs/heads/main.zip)** | [What changed](CHANGELOG.md) | [Security](SECURITY.md)
+**[Download the latest version](https://github.com/AkramMSFT/MSX-GBB-Dashboard-Extension/archive/refs/heads/main.zip)** | [What changed](CHANGELOG.md) | [Security](SECURITY.md)
 
 ## Install on Windows
 
@@ -26,7 +26,7 @@ Needs macOS 12 or later.
 2. Open **Terminal**, paste this line and press Return. It needs no password. If you extracted the ZIP somewhere other than Downloads, change the path.
 
    ```bash
-   bash ~/Downloads/MSX-Dashboard-Extension-main/install-mac.sh
+   bash ~/Downloads/MSX-GBB-Dashboard-Extension-main/install-mac.sh
    ```
 
    It copies the extension to `MSX-Dashboard-Extension` in your home folder and adds a daily update task. macOS may ask whether Terminal can open Downloads, and may say that a background item was added.
@@ -69,7 +69,7 @@ Only what you click, as you, with your own permissions:
 
 ## Remove
 
-On Windows, run `Uninstall.cmd` from the ZIP. On a Mac, run `bash ~/Downloads/MSX-Dashboard-Extension-main/install-mac.sh --uninstall`. Then remove **MSX dashboard** on the extensions page of each browser.
+On Windows, run `Uninstall.cmd` from the ZIP. On a Mac, run `bash ~/Downloads/MSX-GBB-Dashboard-Extension-main/install-mac.sh --uninstall`. Then remove **MSX dashboard** on the extensions page of each browser.
 
 ## Files
 

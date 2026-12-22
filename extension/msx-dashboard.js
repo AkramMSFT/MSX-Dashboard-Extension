@@ -3,9 +3,9 @@
 async function msxDashboard(snapshot, frame) {
   // In live mode everything below draws in the frame and uses its fetch, away from the MSX page's own scripts.
   const window = frame || globalThis, document = window.document, fetch = window.fetch.bind(window);
-  const VERSION = '2.3';
-  const NEWS = ['The dashboard now updates itself. When a new version is installed, this message says what changed.'];
-  const REPO = 'https://github.com/AkramMSFT/MSX-Dashboard-Extension';
+  const VERSION = '2.4';
+  const NEWS = ['The project is now called MSX-GBB-Dashboard-Extension on GitHub, and there is an installer for Mac. There is nothing you need to do.'];
+  const REPO = 'https://github.com/AkramMSFT/MSX-GBB-Dashboard-Extension';
   const outdated = !!frame && globalThis.document.documentElement.dataset.msxDashboard !== VERSION;
   const [updateBy, updateTo] = (frame && globalThis.document.documentElement.dataset.msxUpdate || '').split(' ');
   const CFG = {

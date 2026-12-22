@@ -4,7 +4,7 @@ const MSX = 'https://microsoftsales.crm.dynamics.com';
 const HOME = MSX + '/';                              // redirects to the Microsoft sign-in when needed
 const LANDING = MSX + '/api/data/v9.2/WhoAmI';       // light page to show the dashboard on; only answers 401 when signed out
 const WAIT_MS = 30 * 60 * 1000;
-const FEED = 'https://raw.githubusercontent.com/AkramMSFT/MSX-Dashboard-Extension/main/latest.json';
+const FEED = 'https://raw.githubusercontent.com/AkramMSFT/MSX-GBB-Dashboard-Extension/main/latest.json';
 const RUNNING = chrome.runtime.getManifest().version;
 const HOUR = 60 * 60 * 1000;
 const isMsx = url => typeof url === 'string' && url.startsWith(MSX + '/');
