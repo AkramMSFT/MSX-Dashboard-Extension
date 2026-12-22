@@ -3,5 +3,7 @@
 # Hashes in latest.json are of these exact bytes.
 extension/** -text
 Update.ps1 -text
+*.sh text eol=lf
+update-mac.sh -text
 latest.json -text
 latest.json.sig -text

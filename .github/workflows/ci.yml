@@ -25,3 +25,29 @@ jobs:
       - name: Published files and updater
         shell: powershell
         run: ./tests/Test-Update.ps1
+
+  mac:
+    runs-on: macos-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Published files and updater
+        run: bash tests/test-update-mac.sh
+
+      - name: Install, daily task and uninstall
+        run: |
+          bash install-mac.sh
+          agent="gui/$(id -u)/com.github.akrammsft.msx-dashboard"
+          folder="$HOME/MSX-Dashboard-Extension"
+          sed -i '' 's/"version": "[^"]*"/"version": "1.0"/' "$folder/extension/manifest.json"
+          launchctl kickstart "$agent"
+          for i in $(seq 30); do grep -q 'Updated from 1.0' "$folder/update.log" && break; sleep 1; done
+          cat "$folder/update.log"
+          grep -q 'Updated from 1.0' "$folder/update.log"
+          test -f "$folder/extension/helper.json"
+          bash install-mac.sh --uninstall
+          test ! -e "$folder"
+          if launchctl print "$agent" > /dev/null 2>&1; then echo 'The task is still there'; exit 1; fi

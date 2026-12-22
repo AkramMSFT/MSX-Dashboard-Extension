@@ -29,5 +29,11 @@
                       "path":  "extension/resume.js",
                       "sha256":  "1bc0854feafb4d78c292760120124c23c9d5c84b996cf47182ac203905e546e7"
                   }
-              ]
+              ],
+    "mac":  [
+                {
+                    "path":  "update-mac.sh",
+                    "sha256":  "fc305d5d696fd6eaec6975caed1d07122fa5ed72c0213c1418092a04050773e9"
+                }
+            ]
 }
