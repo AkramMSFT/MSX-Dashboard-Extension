@@ -20,10 +20,23 @@ Repeat steps 3 to 7 in each browser you use for MSX. You can delete the ZIP and 
 
 ## Install on a Mac
 
-1. Download the ZIP and extract it to a folder you will keep.
-2. Follow steps 3 to 7 above, and choose the `extension` folder inside the extracted folder.
+Needs macOS 12 or later.
 
-Updates are not automatic on a Mac. The dashboard says when a new version is available.
+1. Download the ZIP with the link above. If your browser does not extract it, double-click it.
+2. Open **Terminal**, paste this line and press Return. It needs no password. If you extracted the ZIP somewhere other than Downloads, change the path.
+
+   ```bash
+   bash ~/Downloads/MSX-Dashboard-Extension-main/install-mac.sh
+   ```
+
+   It copies the extension to `MSX-Dashboard-Extension` in your home folder and adds a daily update task. macOS may ask whether Terminal can open Downloads, and may say that a background item was added.
+3. Open `edge://extensions` in Edge, or `chrome://extensions` in Chrome.
+4. If an older **MSX dashboard** is listed, remove it. Your account lists are kept.
+5. Turn on **Developer mode**, and leave it on.
+6. Click **Load unpacked**, press `Command+Shift+G`, paste the folder path (it is on your clipboard), press Return and click **Select**.
+7. Pin **MSX dashboard** from the puzzle-piece icon in the toolbar.
+
+Repeat steps 3 to 7 in each browser you use for MSX. Safari and Firefox are not supported.
 
 ## First use
 
@@ -37,12 +50,12 @@ Each browser keeps its own lists.
 
 | Installed with | What happens |
 |---|---|
-| `Install.cmd` | A daily task installs new versions. The extension restarts itself the next time you open or refresh the dashboard, and the dashboard says what changed. |
+| The installer | A daily task installs new versions. The extension restarts itself the next time you open or refresh the dashboard, and the dashboard says what changed. |
 | The ZIP only | The dashboard says when a new version is available. Download the ZIP, extract it over the same folder, and open the dashboard. |
 
-If the dashboard says the automatic update did not work, download the ZIP and run `Install.cmd` again. The reason is in `update.log` in the `MSX-Dashboard-Extension` folder.
+If the dashboard says the automatic update did not work, download the ZIP and run the installer again. The reason is in `update.log` in the `MSX-Dashboard-Extension` folder.
 
-To update at once, right-click `Update.ps1` in that folder and choose **Run with PowerShell**.
+To update at once on Windows, right-click `Update.ps1` in that folder and choose **Run with PowerShell**. On a Mac, run `bash ~/MSX-Dashboard-Extension/update-mac.sh` in Terminal.
 
 ## What it changes in MSX
 
@@ -56,7 +69,7 @@ Only what you click, as you, with your own permissions:
 
 ## Remove
 
-Run `Uninstall.cmd` from the ZIP, then remove **MSX dashboard** on the extensions page of each browser.
+On Windows, run `Uninstall.cmd` from the ZIP. On a Mac, run `bash ~/Downloads/MSX-Dashboard-Extension-main/install-mac.sh --uninstall`. Then remove **MSX dashboard** on the extensions page of each browser.
 
 ## Files
 
@@ -64,6 +77,7 @@ Run `Uninstall.cmd` from the ZIP, then remove **MSX dashboard** on the extension
 |---|---|
 | `extension/` | The extension |
 | `Install.cmd`, `Uninstall.cmd`, `Install.ps1` | Setup and removal on Windows |
-| `Update.ps1` | The updater that the daily task runs |
+| `install-mac.sh` | Setup and removal on a Mac |
+| `Update.ps1`, `update-mac.sh` | The updaters that the daily task runs |
 | `latest.json`, `latest.json.sig` | The current version, the hash of each file, and the signature |
-| `tests/Test-Update.ps1` | Tests of the published files and the updater |
+| `tests/` | Tests of the published files and the updaters |
