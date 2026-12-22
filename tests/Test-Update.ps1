@@ -73,3 +73,4 @@ Test-That 'a path outside the folder is refused' ((Invoke-Update $dir $feed) -eq
 Write-Host "Test folder: $work"
 if ($script:failed) { Write-Host "$script:failed failed"; exit 1 }
 Write-Host 'All tests passed.'
+exit 0
