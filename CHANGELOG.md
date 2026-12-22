@@ -6,6 +6,7 @@ What changed in the MSX dashboard extension, newest first.
 
 ### New features
 
+- **Mac installer.** `install-mac.sh` sets up the extension on a Mac, with the same signed daily updates as on Windows.
 - **Automatic updates on Windows.** `Install.cmd` adds a daily task that installs new versions. Each version is signed, and a file that does not match the signature is refused.
 - **Update messages.** The dashboard says what changed after an update, and says when a new version is available if it was installed without the updater.
 

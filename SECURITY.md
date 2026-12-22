@@ -14,10 +14,10 @@ Report it privately through **Security > Report a vulnerability** on this reposi
 
 Besides MSX, the extension reads `latest.json` from this repository, at most every 6 hours while it is in use, to learn the latest version number. It sends nothing about you or your accounts, and it never loads code from the network.
 
-On Windows, the daily task runs `Update.ps1` as you, without administrator rights. It downloads the files of this repository's `main` branch and changes nothing unless:
+The daily task runs the updater (`Update.ps1` on Windows, `update-mac.sh` on a Mac) as you, without administrator rights. It downloads the files of this repository's `main` branch and changes nothing unless:
 
-- `latest.json` has a valid signature from the author's key. The public key is in `Update.ps1`; the private key is not on GitHub.
+- `latest.json` has a valid signature from the author's key. The public key is in the updater; the private key is not on GitHub.
 - the version is newer than the installed one.
 - every file matches its SHA-256 hash in the signed list.
 
-`Uninstall.cmd` removes the task and the files.
+`Uninstall.cmd`, or `install-mac.sh --uninstall` on a Mac, removes the task and the files.
